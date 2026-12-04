@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care Point — Medical Devices &amp; Surgical Supplies | Ghaziabad &amp; NCR</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .brand span {
+      color: var(--text);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 52px 0 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      border: 1px solid #ccfbf1;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    section {
+      padding: 36px 0;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .card-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">Care <span>Point</span></a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Ghaziabad &amp; Delhi NCR Supply</span>
+      <h1>Quality Medical Devices &amp; Surgical Home-Care Items</h1>
+      <p>
+        Care Point supplies reliable diagnostic devices, home-care surgical consumables, and orthopedic supports
+        for home patients, clinics, and bulk buyers across Ghaziabad &amp; NCR.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://wa.me/919625951008?text=Hello%20Care%20Point%2C%20I%20want%20to%20enquire%20about%20medical%20devices%20%2F%20surgical%20items." target="_blank" rel="noopener">
+          Order / Enquire on WhatsApp
+        </a>
+        <a class="btn btn-secondary" href="tel:+919625951008">Call: +91 96259 51008</a>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2>Our Product Categories</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Diagnostic &amp; Monitoring Devices</h3>
+          <p>Digital BP monitors, glucometers &amp; test strips, pulse oximeters, nebulizers, and digital thermometers.</p>
+          <a class="card-link" href="https://wa.me/919625951008?text=Hello%20Care%20Point%2C%20please%20share%20rates%20for%20Diagnostic%20%26%20Monitoring%20Devices." target="_blank" rel="noopener">Ask Price on WhatsApp &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Surgical &amp; Dressing Consumables</h3>
+          <p>Surgical gloves, face masks, sterile bandages, cotton rolls, gauze pads, and daily dressing essentials.</p>
+          <a class="card-link" href="https://wa.me/919625951008?text=Hello%20Care%20Point%2C%20please%20share%20rates%20for%20Surgical%20%26%20Dressing%20Consumables." target="_blank" rel="noopener">Ask Price on WhatsApp &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Home-Care &amp; Hygiene</h3>
+          <p>Adult diapers, underpads, catheter &amp; urine bags, and daily patient-care hygiene supplies.</p>
+          <a class="card-link" href="https://wa.me/919625951008?text=Hello%20Care%20Point%2C%20please%20share%20rates%20for%20Home-Care%20%26%20Hygiene%20items." target="_blank" rel="noopener">Ask Price on WhatsApp &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Orthopedic &amp; Rehab Supports</h3>
+          <p>Knee caps, lumbar &amp; back support belts, cervical collars, wrist/ankle binders, and mobility aids.</p>
+          <a class="card-link" href="https://wa.me/919625951008?text=Hello%20Care%20Point%2C%20please%20share%20rates%20for%20Orthopedic%20Supports." target="_blank" rel="noopener">Ask Price on WhatsApp &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Why Choose Care Point</h2>
+      <div class="card">
+        <p style="margin-bottom: 0;">
+          Based in Ghaziabad, Uttar Pradesh, Care Point focuses on genuine medical devices and everyday surgical supplies
+          with transparent pricing and quick WhatsApp ordering. Whether you need a single home-care item or regular supply,
+          message us directly for availability and rates.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Order Details</h2>
+      <div class="contact-box">
+        <div><strong>Business Name:</strong> Care Point</div>
+        <div><strong>WhatsApp / Phone:</strong> <a href="https://wa.me/919625951008" target="_blank" rel="noopener">+91 96259 51008</a></div>
+        <div><strong>Service Area:</strong> Ghaziabad &amp; Delhi NCR</div>
+        <div><strong>Order Mode:</strong> Direct WhatsApp Inquiry &amp; Phone Support</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> Care Point. Medical Devices &amp; Surgical Supplies — Ghaziabad &amp; NCR.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
